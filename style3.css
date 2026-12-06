@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #f1f1f1;
+}
+
+.header {
+    background-color: #292929;
+    color: white;
+    text-align: center;
+    padding: 1px;
+}
+
+.header h1 {
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 50px 10px;
+}
+
+.box {
+    background-color: white;
+    width: 160px;
+    padding: 5px 10px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 10px gray;
+}
+
+.box h2 {
+    margin-bottom: 10px;
+}
+
+.box p {
+    color: #555;
+    font-size: 18px;
+}
+
+.food {
+    border-top: 8px solid #e45b64;
+}
+
+.food h2 {
+    color: #c94d57;
+}
+
+.sport {
+    border-top: 8px solid #548ca7;
+}
+
+.sport h2 {
+    color: #548ca7;
+}
+
+.colour {
+    border-top: 8px solid #42a18c;
+}
+
+.colour h2 {
+    color: #42a18c;
+}
+
+.footer {
+    background-color: #292929;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}

@@ -1,0 +1,71 @@
+body {
+    background-color: #adffcb;
+    font-family: Arial;
+    text-align: center;
+    padding: 30px;
+}
+
+.card {
+    background-color: #fffbea;
+    width: 400px;
+    margin: auto;
+    padding: 25px;
+    border: 6px dotted #d58a42;
+    border-radius: 25px;
+}
+
+.small {
+    color: gray;
+    letter-spacing: 3px;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+h1 {
+    color: #584477;
+    font-size: 34px;
+}
+
+.age {
+    background-color: #e97979;
+    color: white;
+    display: inline-block;
+    padding: 10px 22px;
+    border-radius: 25px;
+    font-weight: bold;
+    margin: 5px;
+}
+
+.details {
+    background-color: white;
+    text-align: left;
+    padding: 15px;
+    margin-top: 30px;
+    border-left: 7px solid #438ca8;
+}
+
+.details p {
+    margin: 8px;
+    font-size: 16px;
+}
+
+.costume {
+    color: #bd8645;
+    font-style: italic;
+    margin-top: 25px;
+}
+
+button {
+    background-color: #82bd45;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: bold;
+    margin: 10px;
+}
+
+button:hover {
+    background-color: #6da333;
+}

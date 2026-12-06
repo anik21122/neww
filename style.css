@@ -1,0 +1,111 @@
+body {
+    background-color: #fff4d6;
+    font-family: Georgia;
+    margin: 0;
+    padding: 30px;
+}
+
+.main {
+    background-color: white;
+    width: 500px;
+    margin: auto;
+    border: 2px solid #806044;
+    border-radius: 12px;
+    box-shadow: 5px 5px 15px gray;
+}
+.header {
+    background-color: #75421f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.header h1 {
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+
+.header p {
+    font-style: italic;
+    margin-top: 0;
+}
+
+
+.content {
+    padding: 10px 30px;
+}
+
+h2 {
+    color: #75421f;
+    border-bottom: 2px solid #d6b58a;
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th {
+    background-color: #d99556;
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px dotted gray;
+}
+
+tr:nth-child(even) {
+    background-color: #fff1df;
+}
+
+.offer {
+    background-color: #fff0e3;
+    border: 2px dashed #c98263;
+    border-radius: 15px;
+    text-align: center;
+    padding: 12px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.offer h3 {
+    color: #bd7355;
+}
+
+ol {
+    color: #555;
+    line-height: 30px;
+    padding-left: 40px;
+}
+
+
+.footer {
+    background-color: #fff0df;
+    border-top: 2px solid #806044;
+    text-align: center;
+    padding: 10px;
+}
+
+.footer h4 {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: normal;
+}
+
+button {
+    background-color: #c97854;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 15px;
+    border-radius: 6px;
+    margin: 5px;
+}
